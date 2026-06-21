@@ -1,0 +1,9 @@
+# pyinstaller
+__pycache__
+build
+dist
+*.spec
+*.pyc
+*.pyo
+*.pyd
+*.zip
